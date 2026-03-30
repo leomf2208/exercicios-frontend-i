@@ -1,0 +1,11 @@
+.diaAtual {
+
+  display: flex;
+  justify-content: center;
+  background-color: rgb(14, 77, 251);
+  color: rgb(255, 255, 255);
+
+  margin: 16px;
+  
+}
+

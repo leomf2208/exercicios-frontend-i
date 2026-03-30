@@ -1,0 +1,12 @@
+.mesAtual {
+
+  display: flex;
+  justify-content: left;
+  background-color: rgb(36, 252, 3);
+  color: rgb(255, 255, 255);
+
+  margin: 16px;
+  
+
+
+}

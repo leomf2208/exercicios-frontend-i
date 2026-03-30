@@ -1,0 +1,10 @@
+.anoAtual {
+
+  display: flex;
+  justify-content: right;
+  background-color: rgb(244, 0, 20);
+  color: rgb(255, 247, 0);
+
+  margin: 16px;
+  
+}

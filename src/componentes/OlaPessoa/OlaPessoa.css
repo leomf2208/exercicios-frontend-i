@@ -1,0 +1,8 @@
+.ola-container {
+  background-color: orange;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
